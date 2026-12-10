@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <title>Interra LeadFlow</title>
-  <rect width="64" height="64" rx="16" fill="#00717a"/>
-  <path d="M19 17v25a5 5 0 0 0 5 5h23" stroke="white" stroke-width="6" stroke-linecap="round"/>
-  <path d="M19 33h12a8 8 0 0 0 8-8v-8m0 0-6 6m6-6 6 6" stroke="#66e5e8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="19" cy="17" r="4" fill="white"/>
-  <circle cx="47" cy="47" r="4" fill="#66e5e8"/>
-</svg>
